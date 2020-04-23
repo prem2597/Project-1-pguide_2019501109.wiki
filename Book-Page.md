@@ -15,9 +15,9 @@ After the implementation of the search box. When a user tries to search any of t
 ### Plan of action 
 
 ***
-when the user clicks on the book that he wants to see. Then immediately based on the Isbn number of that book I will write the query to filter that book from the database (but for this the person who is working on search should make the id as Isbn number). 
+The user clicks on the book that he wants to see. Then immediately based on the Isbn number of that book I will write the query to filter that book from the database (but for this the person who is working on search should make the id as Isbn number). 
 
-My book page will also contain a dashboard where I can see my search box and the logout box on the dashboard. My book page layout will contain the book image on the left side of the page where I can retrieve that image from the good reads API. It is a small piece of code where the parameter will be Isbn number and it displays the image of the book.  
+My book page will have a dashboard where I can see my search box and the logout box on the dashboard. My book page layout also contains the book image on the left side of the page where I can retrieve that image from the good reads API. It is a small piece of code where the parameter will be Isbn number and it displays the image of the book.  
 
 Besides the image, book details will be displayed. Where I can retrieve all the book data from my database (While implementing search technique, anyhow the person who is implementing search will create a table with books data). For that book table in my database, Isbn number will be the primary key and after the user clicks on the book based on the Isbn I will write a small query to retrieve the book details from the database. 
 
