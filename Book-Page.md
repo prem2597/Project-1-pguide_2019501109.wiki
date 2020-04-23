@@ -10,7 +10,7 @@
 
 ***
 
-After the implementation of the search box. When a user tries to search any of the books either by its author-name or Isbn or title it should display all the data that matches the search. After that, if a user clicks on any of the resulted searches then immediately my book details page should be displayed which should contain the book like Isbn number, book title, author, reviews count, reviews, and the published year.
+After the implementation of the search box. When a user tries to search any of the books either by its author-name or Isbn or title it should display all the data that matches the search. After that, if a user clicks on any of the resulted searches then immediately my book details page should be displayed which should contain the book details like Isbn number, book title, author, reviews count, reviews, and the published year.
 
 ### Plan of action 
 
@@ -26,8 +26,26 @@ when the user clicks on the book that he wants to see. Then immediately based on
 
 ***
 
-****Programming Languages :
+**Programming Languages:**
 * Python
-* Python
-* Python
-* Python
+* HTML
+* JSON
+* CSS
+* SQL
+
+**FrameWorks:**
+* Python flask
+* Goodreads API
+* PostgreSQL
+
+### Functional Requirements
+
+***
+* If the user had already reviewed the book then he/she should only be able to edit the review but can't add a new review. Only one review should be allowed.
+
+* Once the user sends the request to get to the book Details Page, it will be redirected to the URI /Nameofthebook. If the book has a review already given by the user then it will be retrieved from the database and displayed to the user with an option to Edit the Review. 
+
+### Testing
+
+***
+Unit Testing
