@@ -20,5 +20,14 @@ when the user clicks on the book that he wants to see. Then immediately based on
 ### Layout 
 
 ***
-![UI](https://drive.google.com/open?id=1-FYLeQTw4t1Iy810N6ZOzJWUa-vCylL6)
+![](https://user-images.githubusercontent.com/55681132/80054214-3ca1f380-853c-11ea-8c39-501edeca9a06.png)
 
+### Technical Requirements
+
+***
+
+****Programming Languages :
+* Python
+* Python
+* Python
+* Python
