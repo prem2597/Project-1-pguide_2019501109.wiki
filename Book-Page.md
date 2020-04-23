@@ -2,7 +2,6 @@
 # pguide
 
 ***
-ride
 ***
 
 
@@ -11,6 +10,7 @@ ride
 ***
 
 After the implementation of the search box. When a user tries to search any of the books either by its author-name or Isbn or title it should display all the data that matches the search. After that, if a user clicks on any of the resulted searches then immediately my book details page should be displayed which should contain Isbn number, book title, author, reviews count, reviews, and the published year.
+
 
 ### Plan of action 
 
@@ -47,7 +47,7 @@ I can even display the global rating and number of reviews of the book from the 
 ### Implementation strategy
 
 ***
-** front-end **
+**front-end**
 * If the user had already reviewed the book then he/she should only be able to edit the review but can't add a new review. Only one review should be allowed.
 * when the review is added the overall count of the book review should also increase.
 
