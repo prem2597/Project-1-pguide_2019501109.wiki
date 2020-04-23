@@ -52,7 +52,10 @@ I can even display the global rating and number of reviews of the book from the 
 * when the review is added the overall count of the book review should also increase.
 
 **server-side**
-* Once the user sends the request to get to the book Details Page, it will be redirected to the URI /Nameofthebook. If the book has a review already given by the user then it will be retrieved from the database and displayed to the user with an option to Edit the Review. 
+* Once the user sends the request to get to the book Details Page, it will be redirected to the URI /Nameofthebook. If the book has a review already given by the user then it will be retrieved from the database and displayed to the user with an option to Edit the Review.
+
+**Data Model**
+![](https://user-images.githubusercontent.com/55681132/80061651-8942fa00-854f-11ea-984e-d109136068c8.png)
 
 ### Testing
 
