@@ -1,0 +1,24 @@
+
+## When users click on a book from the results of the search page, they should be taken to a book page, with details about the book: its title, author, publication year, ISBN number, and any reviews that users have left for the book on your website.
+
+***
+
+***
+
+
+### Information
+
+***
+
+After the implementation of the search box. When a user tries to search any of the books either by its author-name or Isbn or title it should display all the data that matches the search. After that, if a user clicks on any of the resulted searches then immediately my book details page should be displayed which should contain the book like Isbn number, book title, author, reviews count, reviews, and the published year.
+
+### Plan of action 
+
+***
+when the user clicks on the book that he wants to see. Then immediately based on the Isbn number of that book I will write the query to filter that book from the database (but for this the person who is working on sear h should make the id as Isbn number). My book page layout will contain the book image on the left side of the page where I can retrieve that image from the good reads API. It is a small code where the parameter will be Isbn number and it is displaying the image. My book page will also contain a dashboard where I can see my search box and the logout box on the dashboard. After that, the image will be displayed on the left side, and beside the image book, details will be displayed. I can retrieve that data from my database (While implementing search anyhow the person who is implementing search will create a table with books data). For that table, my Isbn number will be the primary key and after the user clicks on the book based on the Isbn I will write a small query to retrieve the book details from the database. I can even display the global rating and no reviews from the Goodreads API where Isbn will be the parameter for that request. After displaying all this data now at the bottom I will provide two buttons one is to edit the review of the user if the review was given previously. The other button is to add a review to the book if it is not given by the user previously.
+
+### Layout 
+
+***
+![UI](https://drive.google.com/open?id=1-FYLeQTw4t1Iy810N6ZOzJWUa-vCylL6)
+
